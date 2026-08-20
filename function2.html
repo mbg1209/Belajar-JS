@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+       <input type="number" value="user" onclick="inputnomor()">
+    <br>
+    <input type="number" value="user2" onclick="inputnomor2()">
+    <br>
+    <button id="btnklik" onclick="tomboltambah()">+</button>
+    <button id="btnklik" onclick="tombolkurang()">-</button>
+    <button id="btnklik" onclick="tombolkali()">x</button>
+    <button id="btnklik" onclick="tombolbagi()">:</button>
+    <button id="hapus" onclick="clear()">Clear</button>
+    <p id="hasiltampil"></p>
+<script>
+    function tomboltambah() {
+        let nomorsatu = document.getElementById("user").value;
+        let nomordua = document.getElementById("user2").value;
+        nomorsatu = Number(nomorsatu);
+        nomordua = Number(nomordua);
+
+        hasiltambah = nomorsatu + nomordua;
+
+        let tampilhasil = document.getElementById("hasiltampil").innerText = "hasil : ";
+    }
+    function tombolkurang() {
+        let nomorsatu = document.getElementById("user").value;
+        let nomordua = document.getElementById("user2").value;
+        nomorsatu = Number(nomorsatu);
+        nomordua = Number(nomordua);
+
+        hasiltambah = nomorsatu - nomordua;
+
+        let tampilhasil = document.getElementById("hasiltampil").innerHTML = "hasil : ";
+    }
+    function tombolkali() {
+        let nomorsatu = document.getElementById("user").value;
+        let nomordua = document.getElementById("user2").value;
+        nomorsatu = Number(nomorsatu);
+        nomordua = Number(nomordua);
+
+        hasiltambah = nomorsatu * nomordua;
+
+        let tampilhasil = document.getElementById("hasiltampil").innerHTML = "hasil : ";
+    }
+    function tombolbagi() {
+        let nomorsatu = document.getElementById("user").value;
+        let nomordua = document.getElementById("user2").value;
+        nomorsatu = Number(nomorsatu);
+        nomordua = Number(nomordua);
+
+        hasiltambah = nomorsatu / nomordua;
+
+        let tampilhasil = document.getElementById("hasiltampil").innerHTML = "hasil : ";
+    }
+    function clear() {
+        let clearinput = document.getElementById("user").value="";
+        let clearinput2 = document.getElementById("user2").value="";
+        let hapus = document.getElementById("hapus");
+        console.log("clear");
+    }
+</script>
+</body>
+</html>

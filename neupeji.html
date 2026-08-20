@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New page</title>
+</head>
+<body>
+    <h2>Klik button</h2>
+
+    <button id="buttonclick">Klik</button>
+    <label>Nama</label>
+    <Input type="text" id="namaInput" placeholder="nama Anda"></Input>
+    <Button oneclick="namaAnda()">Klik nama</Button>
+
+    <script>
+        function namaAnda() {
+            const getNama = document.getElementById("namaInput").value;
+            alert("Halo "+getNama+" selamat siang");
+        }
+
+        var nama = document.getElementById("namaInput").value;
+
+        nama.onclick = function() {
+            alert("Halo "+nama+" Selamat Siang");
+        };
+
+        const button = document.getElementById("buttonclick");
+        button.onclick = function() {
+            alert("button terklik")
+        };
+
+    </script>
+</body>
+</html>

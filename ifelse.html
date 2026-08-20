@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function perhitungan(){
+        let nilai = document.getElementById("angka").value;
+        if(nilai >= 90) {
+            document.writeln("sugoii")
+        } else if(nilai >= 80) {
+            document.writeln("mantap")
+        } else {
+            document.writeln("kamu remedial😡")
+        }
+    }
+    perhitungan()
+</script>
+<body>
+    <input type="number" placeholder="Masukkan Angka">
+    <button id="angka" onclick="perhitungan()">klik</button>
+</body>
+</html>

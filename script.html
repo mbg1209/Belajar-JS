@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+</head>
+<body>
+    <h2>Input nama</h2>
+    <input type="text" id="username"
+    placeholder="Aku hebat" oninput="document.getElementById('usernameAnda').innerText = this.value">
+    <br><br>
+    <input type="number" id="nilaisatu"
+    placeholder="Nilai pertama" oninput="document.getElementById('idangkapertama').innerText = this.value">
+    <br><br>
+    <input type="password" id="passwordExample"
+    placeholder="password" oninput="document.getElementById('passwordid').innerText = this.value">
+
+    <p>Angka <span id="idangkapertama"></span></p>
+    <p>Halo <span id="usernameAnda"></span></p>
+    <p>password yang anda ketik <span id="passwordid"></span></p>
+    <script>
+        var nama = "nama anda";
+        var angkaSatu = 2;
+        var angkaDua = 1;
+        var proses = angkaSatu + angkaDua ;
+        console.log(nama)
+        console.log(proses)
+        document.write("hasil dari penjumlahan " +angkaSatu+ " dan " +angkaDua+ " adalah " )
+        document.write(proses);
+    </script>
+    
+</body>
+</html>
